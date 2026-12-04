@@ -1,5 +1,7 @@
 # Compiled output
 /dist
+server/dist
+client/dist
 /tmp
 /out-tsc
 /bazel-out
