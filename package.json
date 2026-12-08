@@ -1,5 +1,5 @@
 {
-  "name": "ts-http-server",
+  "name": "http-api-task-manager",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -14,16 +14,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ruipachecoo/ts-http-server.git"
+    "url": "git+https://github.com/ruipachecoo/http-api-task-manager.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/ruipachecoo/ts-http-server/issues"
+    "url": "https://github.com/ruipachecoo/http-api-task-manager/issues"
   },
-  "homepage": "https://github.com/ruipachecoo/ts-http-server#readme",
+  "homepage": "https://github.com/ruipachecoo/http-api-task-manager#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",

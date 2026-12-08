@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: ts-http-server-db
+    container_name: http-api-task-manager-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
