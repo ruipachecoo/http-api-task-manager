@@ -8,7 +8,7 @@ export function App() {
     <BrowserRouter>
       <div className="app-shell">
         <header className="navbar">
-          <span className="brand">TS HTTP Server</span>
+          <span className="brand">Task Manager</span>
           <nav>
             <NavLink to="/" end>
               Home

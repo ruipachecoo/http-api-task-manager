@@ -81,7 +81,7 @@ export function TasksPage() {
 
   return (
     <section className="card">
-      <h1>Task Manager</h1>
+      <h1>Tasks</h1>
 
       <form onSubmit={handleCreate} className="task-form">
         <input

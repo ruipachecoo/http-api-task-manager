@@ -23,9 +23,9 @@ export function HomePage() {
 
   return (
     <section className="card">
-      <h1>TS HTTP Server</h1>
+      <h1>Home</h1>
       <p className="subtitle">
-        HTTP server with Node.js, TypeScript, Express, React, and PostgreSQL.
+        Task manager for the HTTP server with Node.js, TypeScript, Express, React, and PostgreSQL.
       </p>
 
       <div className="status-box">
