@@ -2,7 +2,7 @@
 
 ![App Screenshot](docs/screenshot.png)
 
-A simple fullstack task manager built with Node.js, Express, PostgreSQL, React, and TypeScript.
+A task manager built with Node.js, Express, PostgreSQL, React, and TypeScript.
 
 ## Prerequisites (Windows)
 
